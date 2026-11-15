@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Wake Up Call</string>
+    <string name="notification_channel_alarm_name">Morning Challenge Alarm</string>
+    <string name="notification_channel_alarm_desc">High-priority full-screen alarm and active 500-second countdown notifications.</string>
+    <string name="notification_channel_status_name">Alarm Status</string>
+    <string name="notification_channel_status_desc">Notifications for rescheduled alarms after reboot.</string>
+</resources>

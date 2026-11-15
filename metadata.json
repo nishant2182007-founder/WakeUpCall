@@ -1,0 +1,6 @@
+{
+  "name": "Wake Up Call",
+  "description": "Personal morning discipline alarm with a 500-second countdown, Strict Mode, and QR-verified wake-up completion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
